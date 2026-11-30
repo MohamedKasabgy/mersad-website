@@ -1,0 +1,447 @@
+{
+  "product": "company-website",
+  "file_count": 88,
+  "inventory_self_excluded": true,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 834,
+      "sha256": "8d74ed338e6a53bee67a5e2767e323da7af6c90fb80edc151ee3a46924a99768"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2434,
+      "sha256": "474fb9498534d720e37a9721d5bb8cc9894f27994cc0367fa933b133250d4b7c"
+    },
+    {
+      "path": "SOURCE_PROVENANCE.json",
+      "bytes": 33054,
+      "sha256": "da50e503c0f63cc66aa19c1d47dfc0ce1a52bc1c447a9e01e9dd822bc5acee83"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 2281,
+      "sha256": "7bc00904ddaa51db454e1a13403d40485157a674ee3fca6b4f6bf017f84c54b0"
+    },
+    {
+      "path": "analysis_options.yaml",
+      "bytes": 1547,
+      "sha256": "d6702eea40def1dc7143adfcf5a3fdf59b8f83ac2ca298857c502775830813a7"
+    },
+    {
+      "path": "assets/artwork/auth/auth-manager-company-code.json",
+      "bytes": 807306,
+      "sha256": "6a867f57fdaaa7f26df0fc59aab7dc43326a470379af19267ab31925265c77fb"
+    },
+    {
+      "path": "assets/artwork/auth/auth-manager-create-account.json",
+      "bytes": 2517572,
+      "sha256": "4078978d73b1a1da0ad19f7eae68eaeda39f77576934dce5c62a54bccd3bd24f"
+    },
+    {
+      "path": "assets/artwork/auth/auth-manager-email-sent.json",
+      "bytes": 800514,
+      "sha256": "9e6a8764183caf6861d414750da4118429383cd06ab165b08f7c2074ca10b009"
+    },
+    {
+      "path": "assets/artwork/auth/auth-manager-forgot-password.json",
+      "bytes": 800606,
+      "sha256": "a3863d65945b58398a9865e4ca9d692d8b5e4309e62ac81f117d1a6e99a4e7b6"
+    },
+    {
+      "path": "assets/artwork/auth/auth-manager-login.json",
+      "bytes": 2510387,
+      "sha256": "df9a8c5f517075ecfb25af081e827f2c45b15d5bc981b329c6f627f58d590b7e"
+    },
+    {
+      "path": "assets/artwork/auth/auth-manager-under-review.json",
+      "bytes": 803130,
+      "sha256": "bd8f27837a3bb844eaa60aadc68687d2456aea728feee61ff6a483e11bf3213d"
+    },
+    {
+      "path": "assets/artwork/login-footer.svg",
+      "bytes": 9500,
+      "sha256": "e42db41cbff18bd20ec2d03e38b310d8dfc1eb50ac4964d496d791c94156be89"
+    },
+    {
+      "path": "assets/artwork/manager/dashboard-icons.json",
+      "bytes": 4720,
+      "sha256": "dcb13e4e338e7d5c710c2e7e8b4ecd25de7bab8576defdd00be53d7eefe42b27"
+    },
+    {
+      "path": "assets/artwork/manager/glyphs/reports-export.svg",
+      "bytes": 330,
+      "sha256": "b4311488364bc2425cfa43b39083ee28e550a60a68dd80014bc982152a86fd70"
+    },
+    {
+      "path": "assets/artwork/manager/glyphs/reports-rider-patterns.svg",
+      "bytes": 334,
+      "sha256": "16e0669fd0b4836d71a55b059face6f34b40f869035e77adff2338654f31a84a"
+    },
+    {
+      "path": "assets/artwork/manager/glyphs/reports-riders.svg",
+      "bytes": 907,
+      "sha256": "3510397854322021a8b7bcd29a63151edd9f50e1568699d5619bd04f126a5349"
+    },
+    {
+      "path": "assets/artwork/manager/glyphs/reports-risk-hotspots.svg",
+      "bytes": 1033,
+      "sha256": "f6b9b4682c5ea931bf8ef80366a48dcb3f56c27faf771793f692a1aeb9f026a0"
+    },
+    {
+      "path": "assets/artwork/manager/glyphs/reports-risky-events.svg",
+      "bytes": 324,
+      "sha256": "bd47426c66b51adbadad845e180abec6fafc068e49c9f0716328e5d6457eecff"
+    },
+    {
+      "path": "assets/artwork/manager/glyphs/reports-route-compliance.svg",
+      "bytes": 577,
+      "sha256": "1cb883c28229c6989a6aa7508c1afc25d9a7da278383591026d40af26d75e08b"
+    },
+    {
+      "path": "assets/artwork/manager/glyphs/reports-trips.svg",
+      "bytes": 1438,
+      "sha256": "fd0309384893ee1dfb22dadb8ce69e260e4a553bb2b46fb474a840924379524b"
+    },
+    {
+      "path": "assets/artwork/manager/glyphs/source-manifest.json",
+      "bytes": 1296,
+      "sha256": "0cc4d7e58b77838c2e340a5fb61fa75e6b5f92e145c2ab6157461d7ac251de9f"
+    },
+    {
+      "path": "assets/artwork/manager/scenes/event-drawer.json",
+      "bytes": 235352,
+      "sha256": "6ff5b56e4c9588a578bbd1821df9700e12a9bdb063619085339380a9ef8d7520"
+    },
+    {
+      "path": "assets/artwork/manager/scenes/settings-data.json",
+      "bytes": 189501,
+      "sha256": "c79c796e5b8ecea740510c8f4482017850859a14b88aeec25f8a2421cb6d3217"
+    },
+    {
+      "path": "assets/artwork/manager/sidebar-dashboard.json",
+      "bytes": 172287,
+      "sha256": "9698110e7c63a5e1f44fd2f1cdffb229126810a4d63c304210728f86e5c17331"
+    },
+    {
+      "path": "assets/artwork/manager/sidebar-event-drawer.json",
+      "bytes": 173625,
+      "sha256": "43a691baabb60e950ce7b27b213a430db725005b6063eb65894abd9e5b7ddaa1"
+    },
+    {
+      "path": "assets/artwork/manager/sidebar-hotspot-details.json",
+      "bytes": 172082,
+      "sha256": "e6f13826b9a4b70b6db447754955d2b9956d3e5756069d6672c280d7e929d868"
+    },
+    {
+      "path": "assets/artwork/manager/sidebar-hotspot-rider-drawer.json",
+      "bytes": 172099,
+      "sha256": "c08cd54560e98ba9a96c44bf5417e88753c272dab26e4ef15cb2cb16ea8a5c76"
+    },
+    {
+      "path": "assets/artwork/manager/sidebar-logout-confirm.json",
+      "bytes": 172967,
+      "sha256": "8b6651f7172a08da84fc6376a077fa7739ca3620e4ed6833b900212dbd902d88"
+    },
+    {
+      "path": "assets/artwork/manager/sidebar-pattern-details.json",
+      "bytes": 172100,
+      "sha256": "e537ad760d5fdf6c160010fdee09f7bb0b9f61907b77071e888525d52f973bf4"
+    },
+    {
+      "path": "assets/artwork/manager/sidebar-reports.json",
+      "bytes": 170694,
+      "sha256": "e02cb9698bbd73c8dbf4c6edddfad2f51e67aaa9b43c68abc5904987e6e788d0"
+    },
+    {
+      "path": "assets/artwork/manager/sidebar-rider-trips.json",
+      "bytes": 172188,
+      "sha256": "e06a019fc908d750b161e5759332d4d6240c640c26dd84590f1b329c509b6d11"
+    },
+    {
+      "path": "assets/artwork/manager/sidebar-riders.json",
+      "bytes": 172908,
+      "sha256": "6f810e9492d0e388b6eb684332e7a9edaf18c7802df51b3383190f109f39d7c0"
+    },
+    {
+      "path": "assets/artwork/manager/sidebar-risk-events.json",
+      "bytes": 173092,
+      "sha256": "cd26976354f997069ba5dc6e4e317a52413245870f31504e5c0c7e4a062d2eaf"
+    },
+    {
+      "path": "assets/artwork/manager/sidebar-risk-hotspots.json",
+      "bytes": 172609,
+      "sha256": "45ec2faba20c847891f40928b6443be6d82263572386eb6a0f067bb93991d230"
+    },
+    {
+      "path": "assets/artwork/manager/sidebar-risk-patterns.json",
+      "bytes": 171958,
+      "sha256": "0bf9ab8d6df5ce9f12cea9bfcd164c754c62bdbdd13fd44f67ed1bf1a7f84ca0"
+    },
+    {
+      "path": "assets/artwork/manager/sidebar-settings-data.json",
+      "bytes": 172068,
+      "sha256": "97b6ad5383eeac39efaffea851e3a5fc29d635c27f8ca55275184d96f3be7cc2"
+    },
+    {
+      "path": "assets/artwork/manager/sidebar-settings.json",
+      "bytes": 171967,
+      "sha256": "61ea87cb476a7d01f30a71ed2403070e200e34ffa1a0b24b9ccf3461e0f5d269"
+    },
+    {
+      "path": "assets/artwork/manager/sidebar-trip-review.json",
+      "bytes": 170427,
+      "sha256": "1ad968687d7a73e19aa7cec418d6f1008b438307f3ac9738ed72378b87afdeea"
+    },
+    {
+      "path": "assets/fonts/Inter.ttf",
+      "bytes": 876576,
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
+    },
+    {
+      "path": "assets/fonts/PlusJakartaSans.ttf",
+      "bytes": 176288,
+      "sha256": "89b3fb38aa0d275d7a731d0d817a4f1622b316b4d7fbdedcf02ee9099ff68bc8"
+    },
+    {
+      "path": "assets/fonts/inter-OFL.txt",
+      "bytes": 4377,
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "path": "assets/fonts/plusjakartasans-OFL.txt",
+      "bytes": 4402,
+      "sha256": "995c7199cab65954f545996326755daee7b63cc6b42b06c13da1f9502ab08a99"
+    },
+    {
+      "path": "assets/images/1a27cb355b5d82.png",
+      "bytes": 121381,
+      "sha256": "1a27cb355b5d827265ce3162e24e5ca83406399cd784fe0596029ee545d2e7c8"
+    },
+    {
+      "path": "assets/images/1b94ce48ec71ba.png",
+      "bytes": 712772,
+      "sha256": "1b94ce48ec71ba61df55f207a742edb2ba3efb2cbb7bf9730e3692cab68223ad"
+    },
+    {
+      "path": "assets/images/5cb8bd3f2f5897.png",
+      "bytes": 544624,
+      "sha256": "5cb8bd3f2f58977b40fa99949ceb6c780124c63aebdd2d2fa938d34a6a7f37a6"
+    },
+    {
+      "path": "assets/images/a356b75a279e69.png",
+      "bytes": 1395767,
+      "sha256": "a356b75a279e69a47f6a26397aa4a7510ea92af8d6cbce9572f786826a3fbdcf"
+    },
+    {
+      "path": "assets/images/b9e3cecd663f9e.png",
+      "bytes": 472598,
+      "sha256": "b9e3cecd663f9e18ac0a1a8159fff0fd9fe518ab75d149a876ba1b83e0a49912"
+    },
+    {
+      "path": "assets/images/ff5e8a649571ad.png",
+      "bytes": 832713,
+      "sha256": "ff5e8a649571adef5175594793d4b1575da2610c1f5e5082aaa23609aa56f040"
+    },
+    {
+      "path": "lib/auth.dart",
+      "bytes": 90919,
+      "sha256": "d48a4e51931e168c1abeb09d0a4bbb72cbe30473c9802dda0867507bf32a42aa"
+    },
+    {
+      "path": "lib/biometric_store.dart",
+      "bytes": 1264,
+      "sha256": "13ea72c4d07add3b4c51b8aa2ead97b81528db5de69c69f5e0f8c236ce110f47"
+    },
+    {
+      "path": "lib/file_export.dart",
+      "bytes": 88,
+      "sha256": "6d421ebdef471d345c92e1f78214c071245876cb181f9dc63d037f729a8aa920"
+    },
+    {
+      "path": "lib/file_export_stub.dart",
+      "bytes": 161,
+      "sha256": "b9972637d86b81c445ef60be97cb9ad19d65aeb5faa3739d50fd1c37eb4f1c4f"
+    },
+    {
+      "path": "lib/file_export_web.dart",
+      "bytes": 595,
+      "sha256": "4e143c0797339ecdc93a0d66104042922c358c5fb8225d6007b7e7ed6a7f3330"
+    },
+    {
+      "path": "lib/live_map.dart",
+      "bytes": 9401,
+      "sha256": "23e3e8035bab1444dc0bc3024cf2cbf7ab824003ab26d94a1ad8204350a58f42"
+    },
+    {
+      "path": "lib/live_workspace.dart",
+      "bytes": 188208,
+      "sha256": "3e0480964b2b80b7d0c8e64c4e397930a1facde3b9ec2b54358c2eca1e1b8f8a"
+    },
+    {
+      "path": "lib/main.dart",
+      "bytes": 10302,
+      "sha256": "7d3aff5f9f4efd3ddad39e53f2f76c05235dca5780ffcf327ef59553c56b5667"
+    },
+    {
+      "path": "lib/manager.dart",
+      "bytes": 30702,
+      "sha256": "82d89905692aa7fa41e2dc6f198b3bb3b70042652664d3eb902d23fc5767b9d1"
+    },
+    {
+      "path": "lib/mobile_gateway.dart",
+      "bytes": 89,
+      "sha256": "01d9a24429ce6d170080061d47ada110f2c9a0fee5c7a73a3144f4b7b6a70470"
+    },
+    {
+      "path": "lib/mobile_gateway_native.dart",
+      "bytes": 18350,
+      "sha256": "961a1e1fa437a75bd3662f34661dc485a4096432a973159579c26ae322253f51"
+    },
+    {
+      "path": "lib/mobile_gateway_stub.dart",
+      "bytes": 1111,
+      "sha256": "b0a0290c37dc73cf8939d05944b8eb9992cdf19cc3cdef375f1ad00040299c29"
+    },
+    {
+      "path": "lib/rider_scene.dart",
+      "bytes": 12960,
+      "sha256": "7bb83bb6be25f2c9e84bae87796b15907da1dca83e2fc4a5d4a322876c5b555d"
+    },
+    {
+      "path": "lib/state.dart",
+      "bytes": 37316,
+      "sha256": "3d049b8237631d3c49be863c853bc14afd62e39c1be9c2ee5cf7fada135d5cb1"
+    },
+    {
+      "path": "lib/telemetry_codec.dart",
+      "bytes": 5694,
+      "sha256": "928dbe9b5876729a54aca6cf8cb78c7c1a26ec69c2a00eb9013b7525e74211b3"
+    },
+    {
+      "path": "lib/ui.dart",
+      "bytes": 20685,
+      "sha256": "a8bc8681d94d4da8e20c4d1cf13015dd6272270132359b70f47df473cfcfb58b"
+    },
+    {
+      "path": "pubspec.lock",
+      "bytes": 28510,
+      "sha256": "7315faee9822dbd12276d084b600840dabb68337051ff9fbb5241ee38e5491bc"
+    },
+    {
+      "path": "pubspec.yaml",
+      "bytes": 4535,
+      "sha256": "deb6085633ae506d38639332a77fe669dabd91b5f90e3c8f7c47e56239a6f741"
+    },
+    {
+      "path": "test/app_state_test.dart",
+      "bytes": 12486,
+      "sha256": "03ae8f4c55269685f02e56461d46d31bab1efdb7ab869dc13aec6c6230b161d3"
+    },
+    {
+      "path": "test/auth_responsive_test.dart",
+      "bytes": 1482,
+      "sha256": "27a0d07ae2760b22682dad2bdccb19f7fcab941b2222e7436370fc59d56dc6a5"
+    },
+    {
+      "path": "test/avatar_state_test.dart",
+      "bytes": 2375,
+      "sha256": "933a8fc3d1e44c178eef208834f1d4319799e91c69f9c94da3ed6d7b38ccd526"
+    },
+    {
+      "path": "test/biometric_signin_test.dart",
+      "bytes": 7172,
+      "sha256": "5f2a581f71f062679e07fa18eedae175ffd41fa7ad87789f9a7f7033d20f355e"
+    },
+    {
+      "path": "test/export_report_test.dart",
+      "bytes": 2834,
+      "sha256": "54ceaa1fa1a1de782784f7c8cdb77a556d94d4eec52ba22efe3d1b9fe6634d3d"
+    },
+    {
+      "path": "test/live_map_controls_test.dart",
+      "bytes": 3968,
+      "sha256": "73f3c4d15c13ca6b551941e210dd9a0fb9b07db45bda9c2d9e208b4b6c446617"
+    },
+    {
+      "path": "test/manager_bindings_test.dart",
+      "bytes": 5894,
+      "sha256": "49499155b8ebec7619ed6e7df4b5113f5f9ca780bd9ccf5c62ef2f3251c1b618"
+    },
+    {
+      "path": "test/manager_preferences_test.dart",
+      "bytes": 13000,
+      "sha256": "65990f9d0443149a9db17da0aa44b54558d2c2da0006b786ff7797b210379e79"
+    },
+    {
+      "path": "test/manager_route_context_test.dart",
+      "bytes": 6912,
+      "sha256": "b5d66504de039191c2383ae2a57b3bdd29e0bca0e86574fe474cda0a3b378ef6"
+    },
+    {
+      "path": "test/mobile_gateway_lifecycle_test.dart",
+      "bytes": 11061,
+      "sha256": "0336a9af577058242a37722a61b82bf2fef5d29db1e5b36e4cb9cabfb67dd933"
+    },
+    {
+      "path": "test/native_telemetry_test.dart",
+      "bytes": 1568,
+      "sha256": "eddd360639841da83cf16101b4f42cbde03621a5ef94090c8dd31a2b0ec623cd"
+    },
+    {
+      "path": "test/product_layout_test.dart",
+      "bytes": 1816,
+      "sha256": "2a70239ab7d5eeefc108750ccc3a9049bffffa0037665059889e7a148056375b"
+    },
+    {
+      "path": "test/product_routing_test.dart",
+      "bytes": 3283,
+      "sha256": "7fb0444408d29afa477c82308ec99fdce155d46acebe1ee7f62f6d23fb498afc"
+    },
+    {
+      "path": "test/profile_company_state_test.dart",
+      "bytes": 3803,
+      "sha256": "edc2892a6d7de92c9f816c234c91446ec1f434d142b4512f299724fc4e034004"
+    },
+    {
+      "path": "test/telemetry_test.dart",
+      "bytes": 4747,
+      "sha256": "9915db1c0b9d4ff496b5dc3280cdbe42cac8f71d79b08998f0e20305bf8eed4d"
+    },
+    {
+      "path": "web/favicon.png",
+      "bytes": 639,
+      "sha256": "cb3fc35f65c789d371f24952868ffecc025a966ccf048c73e98a9928dc0480cb"
+    },
+    {
+      "path": "web/icons/Icon-192.png",
+      "bytes": 8124,
+      "sha256": "06c1de343bee302d2391b7ce72f2eaee0019dc01d160a2fe33eddcef44bc3f78"
+    },
+    {
+      "path": "web/icons/Icon-512.png",
+      "bytes": 41974,
+      "sha256": "53042a49d3191bfd49b671120d4d185d66383c714c6f781d44ca5034fb5cb9b5"
+    },
+    {
+      "path": "web/icons/Icon-maskable-192.png",
+      "bytes": 8124,
+      "sha256": "06c1de343bee302d2391b7ce72f2eaee0019dc01d160a2fe33eddcef44bc3f78"
+    },
+    {
+      "path": "web/icons/Icon-maskable-512.png",
+      "bytes": 41974,
+      "sha256": "53042a49d3191bfd49b671120d4d185d66383c714c6f781d44ca5034fb5cb9b5"
+    },
+    {
+      "path": "web/index.html",
+      "bytes": 1568,
+      "sha256": "85e6855cdfbbefcca28093ad5bb4e899cbd9ec38c27cd1917a02620a45dc2137"
+    },
+    {
+      "path": "web/manifest.json",
+      "bytes": 791,
+      "sha256": "cb8a538dde62208f64b6a2dac0f884902d22aeab32577022cc8ec651346682fb"
+    }
+  ]
+}

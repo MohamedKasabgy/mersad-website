@@ -1,0 +1,79 @@
+[
+  {
+    "asset": "reports-trips.svg",
+    "source_group": "Frame_6",
+    "source": "MERSAD_5-Reports 1.svg",
+    "viewport": [
+      316,
+      230,
+      22,
+      22
+    ]
+  },
+  {
+    "asset": "reports-riders.svg",
+    "source_group": "Frame_7",
+    "source": "MERSAD_5-Reports 1.svg",
+    "viewport": [
+      544,
+      230,
+      22,
+      22
+    ]
+  },
+  {
+    "asset": "reports-risky-events.svg",
+    "source_group": "Frame_8",
+    "source": "MERSAD_5-Reports 1.svg",
+    "viewport": [
+      772,
+      230,
+      22,
+      22
+    ]
+  },
+  {
+    "asset": "reports-route-compliance.svg",
+    "source_group": "Frame_9",
+    "source": "MERSAD_5-Reports 1.svg",
+    "viewport": [
+      316,
+      288,
+      22,
+      22
+    ]
+  },
+  {
+    "asset": "reports-rider-patterns.svg",
+    "source_group": "Frame_10",
+    "source": "MERSAD_5-Reports 1.svg",
+    "viewport": [
+      544,
+      288,
+      22,
+      22
+    ]
+  },
+  {
+    "asset": "reports-risk-hotspots.svg",
+    "source_group": "Frame_11",
+    "source": "MERSAD_5-Reports 1.svg",
+    "viewport": [
+      772,
+      288,
+      22,
+      22
+    ]
+  },
+  {
+    "asset": "reports-export.svg",
+    "source_group": "Frame_19",
+    "source": "MERSAD_5-Reports 1.svg",
+    "viewport": [
+      1132,
+      590,
+      22,
+      22
+    ]
+  }
+]

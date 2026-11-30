@@ -1,0 +1,60 @@
+{
+  "product": "company-website",
+  "role": "manager",
+  "newly_executed_after_split": true,
+  "test_count": 66,
+  "test_result": "PASS",
+  "test_command": "flutter test --no-pub --reporter expanded",
+  "layout_widths_px": [
+    320,
+    375,
+    414,
+    768,
+    1024,
+    1280,
+    1440
+  ],
+  "layout_screens": [
+    "login",
+    "dashboard"
+  ],
+  "routing_checks": [
+    "Own product page renders",
+    "Opposite product/developer route rejected including fixture mode",
+    "Wrong-role session cannot enter protected own page",
+    "Signout reroutes to own login",
+    "Telemetry update does not refresh route"
+  ],
+  "dependency_resolution": "flutter pub get --offline PASS",
+  "analysis": "flutter analyze --no-pub: No issues found",
+  "release_build": {
+    "target": "lib/main.dart",
+    "API_BASE": "mDNS .local backend supplied via dart-define",
+    "command": "flutter build web --release --no-pub --target lib/main.dart --dart-define=API_BASE=http://<backend-host>.local:8765",
+    "status": "PASS",
+    "elapsed_compile_seconds": 34.0,
+    "artifact": "build/web",
+    "source_auth_sha256": "d48a4e51931e168c1abeb09d0a4bbb72cbe30473c9802dda0867507bf32a42aa"
+  },
+  "not_performed": [
+    "No device install/restart",
+    "No hardware/serial/firmware changes",
+    "No Android build",
+    "No public deployment or repository push"
+  ],
+  "local_evidence": "Ignored .validation/ directory contains complete fresh test/analyzer/build output; not part of source inventory",
+  "limits": "Existing physical BLE/iPhone or golden checks from the combined project are not claimed as post-split acceptance. These are fresh source tests and build checks only.",
+  "source_inspection": {
+    "other_product_page_absent": true,
+    "only_own_platforms": true,
+    "developer_dataset_page_absent": true,
+    "no_personal_iOS_signing_team": true
+  },
+  "verification_revision": "standalone-after-inert-fixture-placeholder",
+  "fresh_recheck_utc": "2026-11-30T19:07:33.695992+00:00",
+  "evidence_sha256": {
+    "tests.txt": "8fd9fc08b5b65a675c695e17d452c5db5af6ea002a21b9d65a2bb52fd2a94d80",
+    "analyze.txt": "8d786c4162f11889a46fd89a122853b13dd771159a6fbec05a4b38bee442e3f2",
+    "web-release-build.txt": "91ef6e52dac354e695728a13653f16e59331267959b7792be4663224fc2b9073"
+  }
+}
