@@ -30,3 +30,21 @@ No original-device flash backups, signed app, account data, recordings or databa
 After this repository was separated: **66 tests passed**, covering fixed product routing, role rejection, authentication lifecycle and shared contracts. Login and the own product page were rendered at 320, 375, 414, 768, 1024, 1280 and 1440 px. `flutter analyze --no-pub` reported no issues. The full web release build passed with `lib/main.dart` as the sole entrypoint.
 
 See `VERIFICATION.json`, `SOURCE_PROVENANCE.json` and `SOURCE_INVENTORY.json` for exact scope and hashes. Existing hardware/golden acceptance from the combined project is not presented as post-split testing. Local build/test logs live under ignored `.validation/`.
+
+## Team Demo
+
+Start the [backend Demo service](https://github.com/MohamedKasabgy/mersad-backend/tree/demo)
+on port 8767 and set `MERSAD_ALLOWED_ORIGINS` to the web origin used by the team.
+
+```sh
+flutter build web --release --dart-define=MERSAD_DEMO=true --dart-define=API_BASE=http://your-mac.local:8767
+python3 -m http.server 8081 --bind 0.0.0.0 --directory build/web
+```
+
+Sign in with the demo manager entry from the backend's private
+`data/demo/accounts.json`. While the rider is running a trip, open
+**Riders & Trips → the demo rider → the trip** to view the recorded
+route, maximum speed, and event timeline. **Risky Events** lists the
+simulated Harsh Braking event calculated by the backend. Trip Review
+refreshes automatically. The banner identifies simulated trips throughout
+the Demo website. Reports use the Demo API and its isolated database.

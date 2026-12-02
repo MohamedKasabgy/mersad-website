@@ -64,9 +64,13 @@ class DeliveryTrip {
 }
 
 class AppState extends ChangeNotifier {
-  AppState({this.persist = true, http.Client? client, MobileGateway? gateway})
-    : _client = client ?? http.Client(),
-      gateway = gateway ?? MobileGateway() {
+  AppState({
+    this.persist = true,
+    this.demoMode = const bool.fromEnvironment('MERSAD_DEMO'),
+    http.Client? client,
+    MobileGateway? gateway,
+  }) : _client = client ?? http.Client(),
+       gateway = gateway ?? MobileGateway() {
     this.gateway.onRecord = (record, capture, uncertainty) {
       final acceptedTrip = _acceptRecording ? activeTrip : null;
       final acceptedUser = userId;
@@ -100,6 +104,9 @@ class AppState extends ChangeNotifier {
     };
   }
   final bool persist;
+  final bool demoMode;
+  String get _preferencesKey => demoMode ? 'mersad.demo.v1' : 'mersad.local.v2';
+  String get _apiPrefix => demoMode ? '/demo/api' : '/api';
   final MobileGateway gateway;
   Future<void> _recording = Future.value();
   bool _flushing = false, _acceptRecording = true;
@@ -187,7 +194,7 @@ class AppState extends ChangeNotifier {
   }) async {
     final epoch = _sessionEpoch;
     final uri = Uri.parse(
-      '${serverUrl.replaceFirst(RegExp(r'/+$'), '')}/api$path',
+      '${serverUrl.replaceFirst(RegExp(r'/+$'), '')}$_apiPrefix$path',
     );
     final response =
         await (method == 'POST'
@@ -246,7 +253,7 @@ class AppState extends ChangeNotifier {
     }
     final uri =
         Uri.parse(
-          '${serverUrl.replaceFirst(RegExp(r'/+$'), '')}/api/reports/export',
+          '${serverUrl.replaceFirst(RegExp(r'/+$'), '')}$_apiPrefix/reports/export',
         ).replace(
           queryParameters: {
             'type': reportType,
@@ -279,7 +286,7 @@ class AppState extends ChangeNotifier {
     if (!persist) return;
     final epoch = _sessionEpoch;
     try {
-      final raw = await SharedPreferencesAsync().getString('mersad.local.v2');
+      final raw = await SharedPreferencesAsync().getString(_preferencesKey);
       if (!_currentSession(epoch) || raw == null) return;
       final j = jsonDecode(raw) as Map<String, dynamic>;
       token = j['token'] ?? '';
@@ -343,7 +350,7 @@ class AppState extends ChangeNotifier {
   Future<void> save() async {
     if (persist) {
       await SharedPreferencesAsync().setString(
-        'mersad.local.v2',
+        _preferencesKey,
         jsonEncode({
           'token': rememberSession ? token : '',
           'rememberSession': rememberSession,
@@ -816,16 +823,17 @@ class AppState extends ChangeNotifier {
     if (_currentSession(epoch)) await save();
   }
 
-  Future<void> loadTrip(DeliveryTrip trip) async {
+  Future<void> loadTrip(DeliveryTrip trip, {bool quiet = false}) async {
     final epoch = _sessionEpoch, request = ++_tripDetailRequest;
     selectedTrip = trip;
-    tripDetail = {};
+    if (!quiet) tripDetail = {};
     if (!previewMode) {
       Map<String, dynamic> detail;
       try {
         detail = Map<String, dynamic>.from(await api('/trips/${trip.id}'));
       } catch (e) {
         if (!_currentSession(epoch) || e is ApiException) rethrow;
+        if (quiet) return;
         detail = {};
       }
       if (!_currentSession(epoch) || request != _tripDetailRequest) return;
@@ -890,6 +898,16 @@ class AppState extends ChangeNotifier {
       if (token.isNotEmpty && !previewMode) {
         await flushQueue();
         await refreshWorkspace();
+        final selected = selectedTrip;
+        if (demoMode &&
+            selected != null &&
+            tripDetail['id'] == selected.id &&
+            tripDetail['state'] != 'completed') {
+          final current = trips
+              .where((trip) => trip.id == selected.id)
+              .firstOrNull;
+          if (current != null) await loadTrip(current, quiet: true);
+        }
       }
     } catch (_) {
       if (!_currentSession(epoch)) return;

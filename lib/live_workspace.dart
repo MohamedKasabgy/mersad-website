@@ -1693,7 +1693,13 @@ class _LiveWorkspaceState extends State<LiveWorkspace> {
                         height: 430,
                         route: true,
                       )
-                    : LiveMap(points: points, height: 430),
+                    : LiveMap(
+                        key: s.demoMode
+                            ? ValueKey((detail['id'], points.isEmpty))
+                            : null,
+                        points: points,
+                        height: 430,
+                      ),
                 const SizedBox(height: 14),
                 Wrap(
                   spacing: 16,

@@ -249,7 +249,35 @@ class _MersadAppState extends State<MersadApp> {
 
   @override
   Widget build(BuildContext context) => MaterialApp.router(
-    title: 'MERSAD',
+    title: widget.state.demoMode ? 'MERSAD Demo' : 'MERSAD',
+    builder: (context, child) {
+      if (!widget.state.demoMode) return child!;
+      return Column(
+        children: [
+          Material(
+            color: C.purple,
+            child: SafeArea(
+              bottom: false,
+              child: SizedBox(
+                width: double.infinity,
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(
+                    vertical: 6,
+                    horizontal: 12,
+                  ),
+                  child: Text(
+                    'Demo · Simulated trips',
+                    textAlign: TextAlign.center,
+                    style: tx(13, color: Colors.white, weight: FontWeight.w700),
+                  ),
+                ),
+              ),
+            ),
+          ),
+          Expanded(child: child!),
+        ],
+      );
+    },
     debugShowCheckedModeBanner: false,
     routerConfig: router,
     theme: ThemeData(

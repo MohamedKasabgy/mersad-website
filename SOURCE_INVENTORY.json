@@ -10,8 +10,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2434,
-      "sha256": "474fb9498534d720e37a9721d5bb8cc9894f27994cc0367fa933b133250d4b7c"
+      "bytes": 3294,
+      "sha256": "e44bfcf6733887a18a4153312041086e115d3741e08813f7b3e40fd78bc30721"
     },
     {
       "path": "SOURCE_PROVENANCE.json",
@@ -275,13 +275,13 @@
     },
     {
       "path": "lib/live_workspace.dart",
-      "bytes": 188208,
-      "sha256": "3e0480964b2b80b7d0c8e64c4e397930a1facde3b9ec2b54358c2eca1e1b8f8a"
+      "bytes": 188428,
+      "sha256": "692f9ecf19004f5b78e5008bfca8e23878f6a3758f91e4430ae61675ad481da1"
     },
     {
       "path": "lib/main.dart",
-      "bytes": 10302,
-      "sha256": "7d3aff5f9f4efd3ddad39e53f2f76c05235dca5780ffcf327ef59553c56b5667"
+      "bytes": 11174,
+      "sha256": "91689fea0b6db2134e7e55d1674b6de406e131017956c9af77006a7b1884c487"
     },
     {
       "path": "lib/manager.dart",
@@ -310,8 +310,8 @@
     },
     {
       "path": "lib/state.dart",
-      "bytes": 37316,
-      "sha256": "3d049b8237631d3c49be863c853bc14afd62e39c1be9c2ee5cf7fada135d5cb1"
+      "bytes": 38014,
+      "sha256": "b0e2f087e494a7115dd042c7e1a4c4c3f1d1c57a0278fd18a665de9d79dd674f"
     },
     {
       "path": "lib/telemetry_codec.dart",
